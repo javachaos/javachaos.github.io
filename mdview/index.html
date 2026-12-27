@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>MDView · Mac support</title>
+<style>
+:root{color-scheme:light dark;--paper:#fafbf9;--ink:#13262b;--soft:#42595d;--line:#ccdad8;--teal:#006b6c;--tint:#e6f3f0}
+@media(prefers-color-scheme:dark){:root{--paper:#111a1c;--ink:#f0f5f4;--soft:#b9cecd;--line:#384c4e;--teal:#72e3d5;--tint:#1d3032}}
+body{margin:auto;padding:0 5vw;max-width:43rem;background:var(--paper);color:var(--ink);font:1.07rem/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.5rem 0;color:var(--soft);font-size:.94rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);margin:3rem 0 1rem}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--ink);font-weight:680;font-size:1.16rem;letter-spacing:-.035em;text-decoration:none}
+svg{border-radius:9px;background:linear-gradient(140deg,#148589,#004564);color:white}
+a{color:var(--teal);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+h1{font-size:clamp(2.35rem,7vw,3.2rem);margin:3rem 0 .9rem;letter-spacing:-.055em;line-height:1.1}
+h2{font-size:1.34rem;letter-spacing:-.025em;margin:2rem 0 .5rem;line-height:1.3}
+p{margin:.45rem 0 1rem;color:var(--soft)}
+strong,kbd{color:var(--ink)}
+kbd{white-space:nowrap;font:500 .91em ui-monospace,monospace;padding:.07rem .32rem;border:1px solid var(--line);border-radius:5px}
+.lead{font-size:1.2rem;margin-bottom:2rem}
+section{background:var(--tint);padding:1.45rem;border-radius:1rem}
+section h2{margin:0 0 .65rem}
+.button{display:inline-block;background:var(--teal);color:var(--paper);font-weight:600;text-decoration:none;padding:.64rem 1rem;border-radius:9px}
+.button:hover{text-decoration:underline}
+.small{font-size:.91rem;margin:.9rem 0 0}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/mdview/"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><path d="M7 24V12l5 6 5-6v12m9-12v12m-4-4 4 4 4-4" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> MDView</a><a href="/mdview/privacy/">Privacy policy</a></header>
+<main>
+<h1>MDView support</h1>
+<p class="lead">Open a README, check the source or make a quick edit. MDView runs on macOS 13 and later.</p>
+<section>
+<h2>Contact the developer</h2>
+<p>Report a bug, request a feature or ask a question on GitHub. Include your macOS version, the MDView version from <strong>MDView → About MDView</strong> and the steps that led to the problem.</p>
+<p>Reports are public. Use a made-up example and leave out personal details, private files, access tokens and sensitive URLs.</p>
+<a class="button" href="https://github.com/javachaos/javachaos.github.io/issues/new?title=MDView%20support">Open a support request ↗</a>
+<p class="small">Posting requires a GitHub account. You can also <a href="https://github.com/javachaos/javachaos.github.io/issues?q=is%3Aissue%20MDView">browse existing reports</a>.</p>
+</section>
+<h2>How do I open a Markdown file?</h2>
+<p>Drop it into MDView, press <kbd>⌘O</kbd> or choose <strong>Open With → MDView</strong> in Finder. Documents open in read-only Preview.</p>
+<h2>How do I see the source?</h2>
+<p>Click <strong>Source</strong> or press <kbd>F12</kbd>. If that changes the volume, try <kbd>Fn + F12</kbd>. Choose <strong>Split</strong> to see both views.</p>
+<h2>How do I make a quick edit?</h2>
+<p>Double-click a word in Preview or press <kbd>⌘E</kbd>. Type in Source on the right and check the result on the left. <strong>Save</strong> writes the original file. <strong>Cancel</strong> lets you leave without saving.</p>
+<h2>Where are my images?</h2>
+<p>Keep local images beside the document or in a subfolder. If prompted, use <strong>Choose Folder…</strong> to select the document’s folder. Clear saved access with <strong>File → Forget Image Folders</strong>.</p>
+<p>Remote images stay blocked until you allow them. Choose <strong>View → Load Remote Images…</strong> to reconsider. MDView skips SVG, insecure HTTP, redirects and oversized images.</p>
+<h2>Why can’t I save?</h2>
+<p>If the file changed elsewhere, copy your draft somewhere safe before closing it. Reopen the latest file and compare changes. For an encoding warning, copy your work to a new UTF-8 file in a text editor.</p>
+</main>
+<footer><span>MDView for macOS</span><a href="/mdview/privacy/">Privacy policy</a></footer>
+</body>
+</html>
