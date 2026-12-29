@@ -34,18 +34,19 @@ section h2{margin:0 0 .65rem}
 <header><a class="brand" href="/mdview/"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><path d="M7 24V12l5 6 5-6v12m9-12v12m-4-4 4 4 4-4" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> MDView</a><a href="/mdview/">Support</a></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="lead">MDView reads and edits Markdown on your Mac. The app has no account, advertising, analytics or tracking. The developer does not collect your files, edits, browsing history or personal data through the app.</p>
+<p class="lead">MDView reads and edits Markdown locally on macOS and Android. The app has no account, advertising, analytics or tracking. The developer does not collect your files, edits, browsing history or personal data through the app.</p>
 <h2>Files and folders</h2>
 <p>Your document stays where you opened it. MDView writes changes only when you save. A cloud or network folder may sync files through its own service. A local preference remembers whether you’ve seen Getting Started.</p>
-<p>MDView reads local images from the document folder and its subfolders when macOS allows access. If you choose to remember a folder, MDView stores its path and a read-only permission bookmark on your Mac. Remove saved bookmarks with <strong>File → Forget Image Folders</strong>. Clear the recent file list with <strong>File → Open Recent → Clear Menu</strong>.</p>
+<p><strong>On Mac,</strong> MDView reads local images from the document folder and its subfolders when macOS allows access. If you choose to remember a folder, MDView stores its path and a read-only permission bookmark on your Mac. Remove saved bookmarks with <strong>File → Forget Image Folders</strong>. Clear the recent file list with <strong>File → Open Recent → Clear Menu</strong>.</p>
+<p><strong>On Android,</strong> you choose a document using the system file picker or open it from another app. To display local images, you can grant access to the document’s folder. MDView reads the images referenced in the file. It does not request persistent access to the folder. The editor keeps unsaved text in memory, so save changes before leaving the app.</p>
 <h2>Remote images and links</h2>
-<p>MDView blocks remote images until you choose <strong>Load Images</strong>. The image host then receives the requested URL, including any identifiers it contains, your IP address and standard request information. A unique image address can tell its host that you opened a document. The host controls its own logs and retention.</p>
-<p>Choose <strong>Keep Blocked</strong> to prevent these requests. MDView uses no stored cookies, credentials or disk cache for image downloads. Closing the document clears the app’s downloaded images and permission choices. It cannot recall requests already sent.</p>
+<p>MDView blocks remote images until you choose <strong>Load Images</strong>. The app requests the selected images over HTTPS. The image host then receives the requested URL, including any identifiers it contains, your IP address and standard request information. A unique image address can tell its host that you opened a document. The host controls its own logs and retention.</p>
+<p>Choose <strong>Keep Blocked</strong> to prevent these requests. MDView uses no stored cookies, credentials or disk cache for image downloads. Remote image permissions apply to the open document. It cannot recall requests already sent.</p>
 <p>External links open in your browser when you follow them. The destination’s own privacy practices apply.</p>
 <h2>Support and questions</h2>
 <p>The <a href="https://javachaos.github.io/mdview/">MDView support page</a> and <a href="https://javachaos.github.io/mdview/privacy/">online privacy policy</a> are hosted by GitHub. GitHub processes visits under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
 <p>You can contact the developer about support, privacy or removal of a support post through <a href="https://github.com/javachaos/javachaos.github.io/issues/new?title=MDView%20support">GitHub Issues</a>. Posts are public and may remain available as a support record. Share only the details needed to answer your question. Leave out personal information, private documents and sensitive links.</p>
 </main>
-<footer><span>MDView for macOS</span><a href="/mdview/">Contact support</a></footer>
+<footer><span>MDView for macOS and Android</span><a href="/mdview/">Contact support</a></footer>
 </body>
 </html>
